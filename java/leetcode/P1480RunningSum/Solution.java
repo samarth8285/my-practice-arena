@@ -1,5 +1,5 @@
 // Prefix Sum
-// Time Complexity: O(n)
+// // Time: O(n), Space: O(n) for the output array
 
 class Solution {
     public int[] runningSum(int[] nums) {

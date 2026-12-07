@@ -14,7 +14,7 @@ WHERE low_fats = 'Y' AND recyclable = 'Y';
 
 **Pattern:** Filtering with WHERE
 
-**Time Complexity:** O(n) ful scan
+**Time Complexity:** O(n) full scan
 
 ## Explanation
 The requirements were to select unique product IDs from the Products table, since *product_id* was already a primary key there were no duplicates in it.
