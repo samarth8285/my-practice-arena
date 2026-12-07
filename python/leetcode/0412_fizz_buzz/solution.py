@@ -1,5 +1,5 @@
-# Modulo Check and Simulation
-# Time Complexity: O(n), Space: O(n) for the output list
+# Pattern: Modulo Check and Simulation
+# Time: O(n), Space: O(n) for the output list
 
 def fizzBuzz(n: int) -> list[str]:
     result = []
