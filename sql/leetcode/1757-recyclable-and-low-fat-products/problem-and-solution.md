@@ -12,7 +12,7 @@ FROM  Products
 WHERE low_fats = 'Y' AND recyclable = 'Y';
 ~~~
 
-## Explaination
+## Explanation
 The requirements were to select unique product IDs from the Products table, since *product_id* was already a primary key there were no duplicates in it.
 
 After that the conditon was to display the product id which were both low fat and recyclable, thus the *AND* condition came into play and it helped selecting only those rows which were satisfied both the conditions.

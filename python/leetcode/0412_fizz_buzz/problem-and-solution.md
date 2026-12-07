@@ -22,7 +22,13 @@ def fizzBuzz(n: int) -> list[str]:
     return result
 ~~~
 
-## Explaination
+**Pattern:** Simulation / Modulo Checks
+
+**Time:** O(n)
+
+**Space:** O(n) for the output list
+
+## Explanation
 The problem wanted to display the following under various conditions:
 | Condition | Output |
 | :- | :- |

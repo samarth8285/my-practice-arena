@@ -23,7 +23,13 @@ class Solution {
 }
 ~~~
 
-## Explaination
+**Pattern:** Array Traversal / Prefix Sum
+
+**Time:** O(n)
+
+**Space:** O(n) for the output list
+
+## Explanation
 In this problem we had to return the array of numbers which were sum of all the previous elements and current element.
 
 I first initialized the result array with the fixed size as that of nums array, and since the first element does not have any previous element it would be same element as the one in nums array.
