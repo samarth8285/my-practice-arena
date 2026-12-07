@@ -1,3 +1,6 @@
+// Prefix Sum
+// Time Complexity: O(n)
+
 class Solution {
     public int[] runningSum(int[] nums) {
         int length = nums.length;

@@ -12,6 +12,10 @@ FROM  Products
 WHERE low_fats = 'Y' AND recyclable = 'Y';
 ~~~
 
+**Pattern:** Filtering with WHERE
+
+**Time Complexity:** O(n) ful scan
+
 ## Explanation
 The requirements were to select unique product IDs from the Products table, since *product_id* was already a primary key there were no duplicates in it.
 
@@ -23,4 +27,3 @@ After that the conditon was to display the product id which were both low fat an
 |Parameter | Value |
 | :- | :- |
 | Runtime | 629ms |
-| Memory Used | 0.0B |
