@@ -1,2 +1,14 @@
 # my-practice-arena
-This is a repository for my practice space
+This is a repository for my coding practice space.
+
+Including the links for all the problems solved so far
+
+| Day | Language | Problem Type | Link |
+| :-- | :-- | :-- | :-- |
+| 1 | SQL | Leetcode | [Link](./sql/leetcode/1757-recyclable-and-low-fat-products/problem-and-solution.md) | 
+| | Python | Leetcode | [Link](./python/leetcode/0412_fizz_buzz/problem-and-solution.md) |
+| | Java | Leetcode | [Link](./java/leetcode/P1480RunningSum/problem-and-solution.md) |
+
+The review is being done by claude code on a weekly basis and the document is updated.
+
+Review document Link: [Document Link](https://docs.google.com/document/d/128x4ZFz2uCK8aKT0iYs95H8WWkTaWTCk0G6d8oUn0fA/edit?usp=sharing)
