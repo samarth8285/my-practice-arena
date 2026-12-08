@@ -10,16 +10,16 @@ The problem: given nums of length n, return an array of length 2n where ans[i] =
 ~~~java
 class Solution {
     public int[] getConcatenation(int[] nums) {
-        int nums_length = nums.length;
+        int numsLength = nums.length;
 
-        int new_nums[] = new int[nums_length * 2];
+        int[] newNums = new int[numsLength * 2];
 
-        for (int i = 0; i < nums_length; i++){
-            new_nums[i] = nums[i];
-            new_nums[nums_length + i] = nums[i];
+        for (int i = 0; i < numsLength; i++){
+            newNums[i] = nums[i];
+            newNums[numsLength + i] = nums[i];
         }
 
-        return new_nums;
+        return newNums;
     }
 }
 ~~~

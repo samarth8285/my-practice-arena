@@ -1,4 +1,4 @@
-# 0009 Pallindrome Number
+# 0009 Palindrome Number
 
 ## Problem
 
@@ -8,11 +8,11 @@ Given an integer x, return True if it reads the same forwards and backwards.
 
 ## Solution
 ~~~py
-def isPalindrome(self, x: int) -> bool:   
-    if (x < 0):
+def isPalindrome(x: int) -> bool:   
+    if x < 0:
         return False
     
-    elif (x < 10):
+    elif x < 10:
         return True
     
     str_x = str(x)
@@ -20,7 +20,7 @@ def isPalindrome(self, x: int) -> bool:
 
     i, j = 0, length_of_x-1
 
-    while (i < j):
+    while i < j:
         if str_x[i] != str_x[j]:
             return False
         i += 1
@@ -36,13 +36,13 @@ def isPalindrome(self, x: int) -> bool:
 **Space Complexity:** O(n)
 ## Explanation
 
-In this problem I had to find whether the number is pallindrome or not, which means when read from front and back it should mean the same.
+In this problem I had to find whether the number is palindrome or not, which means when read from front and back it should mean the same.
 
-Since negative number can never be pallindrome because of its sign, thus the result will always be false.
+Since negative number can never be palindrome because of its sign, thus the result will always be false.
 
-Single digit numbers would always be pallindrome in nature, thus the result will be always be true.
+Single digit numbers would always be palindrome in nature, thus the result will be always be true.
 
-Now all that remains are those which are 10 and above. For those number I converted them into strings and traversed them from both the sides, if any digit mismatches I return the result as false. If no such case is found then I return it true as it would be a pallindrome.
+Now all that remains are those which are 10 and above. For those number I converted them into strings and traversed them from both the sides, if any digit mismatches I return the result as false. If no such case is found then I return it true as it would be a palindrome.
 
 ## Result
 

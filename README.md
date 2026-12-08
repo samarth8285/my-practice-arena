@@ -8,6 +8,9 @@ Including the links for all the problems solved so far
 | 1 | SQL | Leetcode | [Link](./sql/leetcode/1757-recyclable-and-low-fat-products/problem-and-solution.md) | 
 | | Python | Leetcode | [Link](./python/leetcode/0412_fizz_buzz/problem-and-solution.md) |
 | | Java | Leetcode | [Link](./java/leetcode/P1480RunningSum/problem-and-solution.md) |
+ 2 | SQL | Leetcode | [Link](./sql/leetcode/0584-find-customer-referee/problem-and-solution.md) | 
+| | Python | Leetcode | [Link](./python/leetcode/0009_palindrome_number/problem-and-solution.md) |
+| | Java | Leetcode | [Link](./java/leetcode/P1929ConcatenationOfArray/problem-and-solution.md) |
 
 The review is being done by claude code on a weekly basis and the document is updated.
 

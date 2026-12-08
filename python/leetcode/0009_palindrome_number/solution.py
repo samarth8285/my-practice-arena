@@ -1,12 +1,11 @@
 # Pattern: Two Pointers
 # Time: O(n), Space: O(n)
 
-def isPalindrome(self, x: int) -> bool:
-        
-    if (x < 0):
+def isPalindrome(x: int) -> bool:   
+    if x < 0:
         return False
     
-    elif (x < 10):
+    elif x < 10:
         return True
     
     str_x = str(x)
@@ -14,7 +13,7 @@ def isPalindrome(self, x: int) -> bool:
 
     i, j = 0, length_of_x-1
 
-    while (i < j):
+    while i < j:
         if str_x[i] != str_x[j]:
             return False
         i += 1
