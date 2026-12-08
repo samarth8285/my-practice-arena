@@ -1,4 +1,4 @@
-# 0009 Palindrome Number
+# 0009 Pallindrome Number
 
 ## Problem
 
@@ -33,7 +33,7 @@ def isPalindrome(self, x: int) -> bool:
 
 **Time Complexity:** O(n) 
 
-**Space Complexity:** O(1)
+**Space Complexity:** O(n)
 ## Explanation
 
 In this problem I had to find whether the number is pallindrome or not, which means when read from front and back it should mean the same.

@@ -1,5 +1,5 @@
-// 
-// 
+// Pattern: Array Concatenation
+// Time: O(n), Space: O(n) for the output array
 
 class Solution {
     public int[] getConcatenation(int[] nums) {

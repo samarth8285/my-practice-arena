@@ -40,5 +40,5 @@ After that I looped over the nums array from the previous element and added the 
 
 |Parameter | Value | Beats |
 | :- | :- | :- |
-| Runtime | 0ms | 100.00%
+| Runtime | 0ms | 100.00% |
 | Memory Used | 43.98MB | 29.77% |

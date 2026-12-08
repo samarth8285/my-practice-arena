@@ -24,7 +24,7 @@ class Solution {
 }
 ~~~
 
-**Patten:** Array Concatenation
+**Pattern:** Array Concatenation
 
 **Time Complexity:** O(n)
 
@@ -40,5 +40,5 @@ To address this problem I created a new empty array for double the size and fill
 
 Parameter | Value | Beats |
 | :- | :- | :- |
-| Runtime | 1ms | 97.77%
+| Runtime | 1ms | 97.77% |
 | Memory Used | 46.97MB | 16.46% |
