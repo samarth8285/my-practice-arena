@@ -27,7 +27,7 @@ class Solution {
 }
 ~~~
 
-**Pattern:** Two Pointers
+**Pattern:** Interleaving
 
 **Time Complexity:** O(n)
 

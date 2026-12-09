@@ -1,4 +1,4 @@
-// Pattern: Two Pointers
+// Pattern: Interleaving
 // Time: O(n), Space: O(n)
 
 class Solution {
