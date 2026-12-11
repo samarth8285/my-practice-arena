@@ -18,7 +18,7 @@ def lengthOfLastWord(s: str) -> int:
 
 **Pattern:** String manipulation
 
-**Time Complexity:** O(1)
+**Time Complexity:** O(n)
 
 **Space Complexity:** O(n), n is the number of words
 

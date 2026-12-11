@@ -1,5 +1,5 @@
 # Pattern: String manipulation
-# Time: O(1), Space: O(n), n is the number of words
+# Time: O(n), Space: O(n), n is the number of words
 
 def lengthOfLastWord(s: str) -> int:
     s = s.strip()
