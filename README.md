@@ -14,6 +14,9 @@ Including the links for all the problems solved so far
 | 3 | SQL | Leetcode | [Link](./sql/leetcode/595-big-countries/problem-and-solution.md) |
 | | Python | Leetcode | [Link](./python/leetcode/0344_reverse_string/problem-and-solution.md) |
 | | Java | Leetcode | [Link](./java/leetcode/1470ShuffletheArray/problem-and-solution.md) |
+| 3 | SQL | Leetcode | [Link](./sql/leetcode/1148-article-views/problem-and-solution.md) |
+| | Python | Leetcode | [Link](./python/leetcode/0058_length_of_last_word/problem-and-solution.md) |
+| | Java | Leetcode | [Link](./java/leetcode/1672RichestCustomerWealth/problem-and-solution.md) |
 
 The review is being done by claude code on a weekly basis and the document is updated.
 
