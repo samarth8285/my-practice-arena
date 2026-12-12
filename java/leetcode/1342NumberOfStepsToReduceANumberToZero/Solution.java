@@ -8,11 +8,10 @@ class Solution {
         while (temp != 0){
             if (temp % 2 == 0) {
                 temp /= 2;
-                numberOfStepsTaken += 1;
             } else{
                 temp -= 1;
-                numberOfStepsTaken += 1;
             }
+            numberOfStepsTaken += 1;
         }
 
         return numberOfStepsTaken;
