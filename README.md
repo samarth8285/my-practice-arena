@@ -17,6 +17,9 @@ Including the links for all the problems solved so far
 | 4 | SQL | Leetcode | [Link](./sql/leetcode/1148-article-views/problem-and-solution.md) |
 | | Python | Leetcode | [Link](./python/leetcode/0058_length_of_last_word/problem-and-solution.md) |
 | | Java | Leetcode | [Link](./java/leetcode/1672RichestCustomerWealth/problem-and-solution.md) |
+| 5 | SQL | Leetcode | [Link](./sql/leetcode/0683-invalid-tweets/problem-and-solution.md) |
+| | Python | Leetcode | [Link](./python/leetcode/0125_valid_palindrome/problem-and-solution.md) |
+| | Java | Leetcode | [Link](./java/leetcode/1342NumberOfStepsToReduceANumberToZero/problem-and-solution.md) |
 
 The review is being done by claude code on a weekly basis and the document is updated.
 

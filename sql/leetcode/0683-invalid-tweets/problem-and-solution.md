@@ -24,4 +24,4 @@ To solve this problem I filtered the rows who had the length of the content more
 
 |Parameter | Value | Beats |
 | :- | :- | :- |
-|Runtime | 481ms | 98.16% |
+| Runtime | 481ms | 98.16% |
