@@ -23,7 +23,7 @@ Including the links for all the problems solved so far
 | 8 | SQL | Leetcode | [Link](./sql/leetcode/0620-not-boring-movies/problem-and-solution.md) |
 | | Python | Leetcode | [Link](./python/leetcode/0013_roman_to_integer/problem-and-solution.md) |
 | | Java | Leetcode | [Link](./java/leetcode/0066PlusOne/problem-and-solution.md) |
-| 9 | SQL | Leetcode | [Link](./sql/leetcode/1873-calculate-special-bonus/) |
+| 9 | SQL | Leetcode | [Link](./sql/leetcode/1873-calculate-special-bonus/problem-and-solution.md) |
 | | Python | Leetcode | [Link](./python/leetcode/0014_longest_common_prefix/problem-and-solution.md) |
 | | Java | Leetcode | [Link](./java/leetcode/0027RemoveElement/problem-and-solution.md) |
 
