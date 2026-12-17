@@ -1,5 +1,5 @@
-# Pattern: Longest Common Prefix
-# Time: O(n) where n is number of strings, Space: O(1)
+# Pattern: Horizontal Scanning
+# Time: O(S) where S is the total number of characters, Space: O(1)
 
 def longestCommonPrefix(strs: list[str]) -> str:
     common_prefix = strs[0]

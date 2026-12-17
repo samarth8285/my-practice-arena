@@ -29,9 +29,9 @@ def longestCommonPrefix(strs: list[str]) -> str:
     return common_prefix
 ~~~
 
-**Pattern:** Longest Common Prefix
+**Pattern:** Horizontal Scanning
 
-**Time Complexity:** O(n)
+**Time Complexity:** O(S), where S is the total number of characters
 
 **Space Complexity:** O(1)
 
