@@ -1,5 +1,5 @@
 # Pattern: Hash Map
-# Time: O(n) where n is number of digits, Space: O(1)
+# Time: O(n) where n is number of characters, Space: O(1)
 
 def romanToInt(s: str) -> int:
     roman_numerals = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}

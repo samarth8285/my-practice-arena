@@ -25,7 +25,7 @@ def romanToInt(s: str) -> int:
 
 **Pattern:** Hash Map
 
-**Time Complexity:** O(n) where n is number of digits
+**Time Complexity:** O(n) where n is number of characters
 
 **Space Complexity:** O(1)
 

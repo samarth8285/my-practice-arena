@@ -22,7 +22,7 @@ Including the links for all the problems solved so far
 | | Java | Leetcode | [Link](./java/leetcode/1342NumberOfStepsToReduceANumberToZero/problem-and-solution.md) |
 | 8 | SQL | Leetcode | [Link](./sql/leetcode/0620-not-boring-movies/problem-and-solution.md) |
 | | Python | Leetcode | [Link](./python/leetcode/0013_roman_to_integer/problem-and-solution.md) |
-| | Java | Leetcode | [Link](./java/leetcode/0066PlusOne/problem-and-solution.md)
+| | Java | Leetcode | [Link](./java/leetcode/0066PlusOne/problem-and-solution.md) |
 
 The review is being done by claude code on a weekly basis and the document is updated.
 
