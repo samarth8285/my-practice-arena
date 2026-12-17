@@ -10,10 +10,9 @@ Return the result table sorted by id in ascending order.
 ## Solution
 
 ~~~sql
-SELECT author_id AS id
+SELECT DISTINCT author_id AS id
 FROM Views
 WHERE author_id = viewer_id
-GROUP BY author_id
 ORDER BY author_id ASC;
 ~~~
 
@@ -25,7 +24,7 @@ ORDER BY author_id ASC;
 
 To solve this problem I first filtered out the rows who have read their own articles, which addressed the first condition of author reading their own article atleast once.
 
-To get distinct count I grouped the author_id column and ordered them in ascending order by using ORDER BY and ASC keywords.
+To get distinct author_id column and ordered them in ascending order by using ORDER BY and ASC keywords.
 
 
 ## Result

@@ -31,7 +31,7 @@ def isPalindrome(x: int) -> bool:
 
 **Pattern:** Two Pointer
 
-**Time Complexity:** O(n) 
+**Time Complexity:** O(n), where n is number of digits
 
 **Space Complexity:** O(n)
 ## Explanation

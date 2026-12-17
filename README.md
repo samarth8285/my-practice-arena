@@ -7,17 +7,17 @@ Including the links for all the problems solved so far
 | :-- | :-- | :-- | :-- |
 | 1 | SQL | Leetcode | [Link](./sql/leetcode/1757-recyclable-and-low-fat-products/problem-and-solution.md) | 
 | | Python | Leetcode | [Link](./python/leetcode/0412_fizz_buzz/problem-and-solution.md) |
-| | Java | Leetcode | [Link](./java/leetcode/P1480RunningSum/problem-and-solution.md) |
+| | Java | Leetcode | [Link](./java/leetcode/1480RunningSum/problem-and-solution.md) |
 | 2 | SQL | Leetcode | [Link](./sql/leetcode/0584-find-customer-referee/problem-and-solution.md) | 
 | | Python | Leetcode | [Link](./python/leetcode/0009_palindrome_number/problem-and-solution.md) |
-| | Java | Leetcode | [Link](./java/leetcode/P1929ConcatenationOfArray/problem-and-solution.md) |
+| | Java | Leetcode | [Link](./java/leetcode/1929ConcatenationOfArray/problem-and-solution.md) |
 | 3 | SQL | Leetcode | [Link](./sql/leetcode/0595-big-countries/problem-and-solution.md) |
 | | Python | Leetcode | [Link](./python/leetcode/0344_reverse_string/problem-and-solution.md) |
 | | Java | Leetcode | [Link](./java/leetcode/1470ShuffletheArray/problem-and-solution.md) |
 | 4 | SQL | Leetcode | [Link](./sql/leetcode/1148-article-views/problem-and-solution.md) |
 | | Python | Leetcode | [Link](./python/leetcode/0058_length_of_last_word/problem-and-solution.md) |
 | | Java | Leetcode | [Link](./java/leetcode/1672RichestCustomerWealth/problem-and-solution.md) |
-| 5 | SQL | Leetcode | [Link](./sql/leetcode/0683-invalid-tweets/problem-and-solution.md) |
+| 5 | SQL | Leetcode | [Link](./sql/leetcode/1683-invalid-tweets/problem-and-solution.md) |
 | | Python | Leetcode | [Link](./python/leetcode/0125_valid_palindrome/problem-and-solution.md) |
 | | Java | Leetcode | [Link](./java/leetcode/1342NumberOfStepsToReduceANumberToZero/problem-and-solution.md) |
 

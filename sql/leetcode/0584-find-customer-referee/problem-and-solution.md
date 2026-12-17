@@ -10,7 +10,7 @@ A Customer table has id, name and referee_id. Return the names of customers who 
 ~~~sql
 SELECT name
 FROM Customer
-WHERE referee_id != 2 OR referee_id IS NULL;
+WHERE referee_id <> 2 OR referee_id IS NULL;
 ~~~
 
 **Pattern:** Filtering with WHERE and handling NULL

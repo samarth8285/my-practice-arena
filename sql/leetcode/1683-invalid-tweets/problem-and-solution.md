@@ -1,4 +1,4 @@
-# 0683 Invalid Tweets
+# 1683 Invalid Tweets
 
 ## Problem
 Write a solution to find the IDs of the invalid tweets. The tweet is invalid if the number of characters used in the content of the tweet is strictly greater than 15.
@@ -10,7 +10,7 @@ Write a solution to find the IDs of the invalid tweets. The tweet is invalid if 
 ~~~sql
 SELECT tweet_id
 FROM Tweets
-WHERE LENGTH(content) > 15;
+WHERE CHAR_LENGTH(content) > 15;
 ~~~
 
 **Pattern:** Filter rows based on condition 

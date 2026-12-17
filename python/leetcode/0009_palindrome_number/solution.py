@@ -1,5 +1,5 @@
 # Pattern: Two Pointers
-# Time: O(n), Space: O(n)
+# Time: O(n) where n is number of digits, Space: O(n)
 
 def isPalindrome(x: int) -> bool:   
     if x < 0:

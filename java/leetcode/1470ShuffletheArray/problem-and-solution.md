@@ -17,9 +17,9 @@ class Solution {
         int j = 0;
 
         for (int i = 0; i < n; i++){
+            j = 2 * i;
             result[j] = nums[i];
             result[j+1] = nums[n+i];
-            j += 2;
         }
 
         return result;

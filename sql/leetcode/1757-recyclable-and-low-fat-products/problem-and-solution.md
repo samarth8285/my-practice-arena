@@ -8,7 +8,7 @@ A Products table has product_id, low_fats and recyclable. Both flag columns hold
 ## Solution
 ~~~sql
 SELECT product_id
-FROM  Products
+FROM Products
 WHERE low_fats = 'Y' AND recyclable = 'Y';
 ~~~
 
