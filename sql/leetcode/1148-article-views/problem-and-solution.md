@@ -16,9 +16,9 @@ WHERE author_id = viewer_id
 ORDER BY author_id ASC;
 ~~~
 
-**Pattern:** Sorting and grouping
+**Pattern:** Filtering + DISTINCT
 
-**Time Complexity:** O(n)
+**Time Complexity:** O(n log n) due to DISTINCT and ORDER BY 
 
 ## Explanation
 

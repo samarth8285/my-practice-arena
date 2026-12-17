@@ -18,7 +18,7 @@ WHERE CHAR_LENGTH(content) > 15;
 **Time Complexity:** O(n)
 
 ## Explanation
-To solve this problem I filtered the rows who had the length of the content more than 15. And to get the length of the content I used the LENGTH() in MySQL.
+To solve this problem I filtered the rows who had the length of the content more than 15. And to get the length of the content I used the CHAR_LENGTH() in MySQL.
 
 ## Result
 

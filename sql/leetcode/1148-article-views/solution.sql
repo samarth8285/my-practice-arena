@@ -1,5 +1,5 @@
--- Pattern: Sorting and grouping
--- Time: O(n) full scan
+-- Pattern: Filtering + DISTINCT
+-- Time: O(n log n) due to DISTINCT and ORDER BY
 
 SELECT DISTINCT author_id AS id
 FROM Views
