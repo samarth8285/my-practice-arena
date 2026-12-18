@@ -1,0 +1,9 @@
+-- Pattern: Subquery
+-- Time: O(n)
+
+SELECT name AS Customers
+FROM Customers
+WHERE id NOT IN (
+    SELECT DISTINCT customerId
+    FROM Orders
+);
