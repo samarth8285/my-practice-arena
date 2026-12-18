@@ -26,6 +26,9 @@ Including the links for all the problems solved so far
 | 9 | SQL | Leetcode | [Link](./sql/leetcode/1873-calculate-special-bonus/problem-and-solution.md) |
 | | Python | Leetcode | [Link](./python/leetcode/0014_longest_common_prefix/problem-and-solution.md) |
 | | Java | Leetcode | [Link](./java/leetcode/0027RemoveElement/problem-and-solution.md) |
+| 10 | SQL | Leetcode | [Link](./sql/leetcode/0183-customers-who-never-order/problem-and-solution.md) |
+| | Python | Leetcode | [Link](./python/leetcode/0242_valid_anagram/problem-and-solution.md) |
+| | Java | Leetcode | [Link](./java/leetcode/0026RemoveDuplicatesFromSortedArray/problem-and-solution.md) |
 
 The review is being done by claude code on a weekly basis and the document is updated.
 
