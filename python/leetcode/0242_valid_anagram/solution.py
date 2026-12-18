@@ -1,5 +1,5 @@
 # Pattern: Hash Table
-# Time: O(n), Space: O(n) where n is the length of the unique characters in the string
+# Time: O(n), Space: O(n) where n is the number of unique characters in the string
 
 def isAnagram(s: str, t: str) -> bool:
     if len(s) != len(t):
