@@ -1,5 +1,5 @@
-# Pattern: Sliding Window
-# Time: O(n), Space: O(1)
+# Pattern: Brute force string matching (two pointers with backtracking)
+# Time: O(n·m), Space: O(1)  where n = len(haystack), m = len(needle)
 
 def strStr(haystack: str, needle: str) -> int:
     if len(needle) > len(haystack):

@@ -30,9 +30,9 @@ def strStr(haystack: str, needle: str) -> int:
     return -1
 ~~~
 
-**Pattern:** Sliding Window
+**Pattern:** Brute force string matching (two pointers with backtracking)
 
-**Time Complexity:** O(n)
+**Time Complexity:** O(n x m), where n = len(haystack), m = len(needle)
 
 **Space Complexity:** O(1)
 

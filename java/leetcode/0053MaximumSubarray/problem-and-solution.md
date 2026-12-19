@@ -9,19 +9,11 @@ Given an integer array nums, find the subarray with the largest sum, and return 
 ~~~java
 class Solution {
     public int maxSubArray(int[] nums) {
-        if (nums.length == 1){
-            return nums[0];
-        }
-
         int sumOfSubArray = 0;
         int maxSumOfSubArray = Integer.MIN_VALUE;
 
         for(int num : nums) {
-            if ((num + sumOfSubArray) > num){
-                sumOfSubArray += num;
-            } else {
-                sumOfSubArray = num;
-            }
+            sumOfSubArray = Math.max(num, sumOfSubArray + num);
             maxSumOfSubArray = Math.max(sumOfSubArray, maxSumOfSubArray);
         }
 
@@ -30,7 +22,7 @@ class Solution {
 }
 ~~~
 
-**Pattern:** Divide and Conquer
+**Pattern:** Kadane's Algorithm
 
 **Time Complexity:** O(n)
 
