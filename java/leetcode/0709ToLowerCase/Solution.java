@@ -3,9 +3,9 @@
 
 class Solution {
     public String toLowerCase(String s) {
-        char[] newStringChars = new char[s.length()];
-        for (int i = 0; i < s.length(); i++) {
-            char c = s.charAt(i);
+        char[] newStringChars = s.toCharArray();
+        for (int i = 0; i < s.length(); i++)  {
+            char c = newStringChars[i];
             if (c >= 'A' && c <= 'Z' ){
                 c += ('a' - 'A');
             }

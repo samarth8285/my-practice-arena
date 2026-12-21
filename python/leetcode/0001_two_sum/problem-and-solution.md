@@ -11,14 +11,14 @@ You may assume that each input would have exactly one solution, and you may not 
 
 ~~~py
 def twoSum(nums: list[int], target: int) -> list[int]:
-    compliment = {}
+    complement = {}
 
     for i, num in enumerate(nums):
-        if num in compliment:
-            return [compliment[num], i]
+        if num in complement:
+            return [complement[num], i]
         
         second_num = target - num
-        compliment[second_num] = i
+        complement[second_num] = i
     
     return [-1, -1]
 ~~~
