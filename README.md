@@ -33,6 +33,9 @@ Including the links for all the problems solved so far
 | | Java | Leetcode | [Link](./java/leetcode/0121BestTimeToBuyAndSellStock/problem-and-solution.md) |
 | 12 | Python | Leetcode | [Link](./python/leetcode/0028_find_the_index_of_the_first_occurrence_in_a_string/problem-and-solution.md) |
 | | Java | Leetcode | [Link](./java/leetcode/0053MaximumSubarray/problem-and-solution.md) |
+| 15 | SQL | Leetcode | [Link](./sql/leetcode/0175-combine-two-tables/problem-and-solution.md) |
+| | Python | Leetcode | [Link](./python/leetcode/0001_two_sum/problem-and-solution.md) |
+| | Java | Leetcode | [Link](./java/leetcode/0709ToLowerCase/problem-and-solution.md) |
 
 The review is being done by claude code on a weekly basis and the document is updated.
 
