@@ -1,7 +1,7 @@
 -- Pattern: Left Join
--- Time: O(n)
+-- Time: O(n + m), where n is the number of rows in Person table and m is the number of rows in Address table
 
-SELECT firstName, lastName, city, state
-FROM Person
-LEFT JOIN Address
-ON Person.personId = Address.personId;
+SELECT p.firstName, p.lastName, a.city, a.state
+FROM Person p
+LEFT JOIN Address a
+ON p.personId = a.personId;

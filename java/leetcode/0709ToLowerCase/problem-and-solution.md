@@ -12,8 +12,8 @@ class Solution {
         char[] newStringChars = new char[s.length()];
         for (int i = 0; i < s.length(); i++) {
             char c = s.charAt(i);
-            if (c >= 65 && c<= 90 ){
-                c += 32;
+            if (c >= 'A' && c <= 'Z' ){
+                c += ('a' - 'A');
             }
             newStringChars[i] = c;
         }
