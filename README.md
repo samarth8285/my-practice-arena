@@ -36,6 +36,9 @@ Including the links for all the problems solved so far
 | 15 | SQL | Leetcode | [Link](./sql/leetcode/0175-combine-two-tables/problem-and-solution.md) |
 | | Python | Leetcode | [Link](./python/leetcode/0001_two_sum/problem-and-solution.md) |
 | | Java | Leetcode | [Link](./java/leetcode/0709ToLowerCase/problem-and-solution.md) |
+| 16 | SQL | Leetcode | [Link](./sql/leetcode/1378-replace-employee-id-with-the-unique-identifier/problem-and-solution.md) |
+| | Python | Leetcode [Link](./python/leetcode/0217_contains_duplicate/problem-and-solution.md) |
+| | Java | Leetcode | [Link](./java/leetcode/1108DefangingAnIPAddress/problem-and-solution.md) |
 
 The review is being done by claude code on a weekly basis and the document is updated.
 
