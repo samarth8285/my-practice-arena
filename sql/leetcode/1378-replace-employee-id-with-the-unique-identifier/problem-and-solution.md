@@ -1,6 +1,6 @@
 # 1378 Replace Employee ID With The Unique Identifier
 ## Problem
-Write a solution to show the unique ID of each user, If a user does not have a unique ID replace just show null.
+Write a solution to show the unique ID of each user, If a user does not have a unique ID just show null.
 
 **Link:** https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/
 

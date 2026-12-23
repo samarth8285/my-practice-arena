@@ -39,6 +39,9 @@ Including the links for all the problems solved so far
 | 16 | SQL | Leetcode | [Link](./sql/leetcode/1378-replace-employee-id-with-the-unique-identifier/problem-and-solution.md) |
 | | Python | Leetcode | [Link](./python/leetcode/0217_contains_duplicate/problem-and-solution.md) |
 | | Java | Leetcode | [Link](./java/leetcode/1108DefangingAnIPAddress/problem-and-solution.md) |
+| 17 | SQL | Leetcode | [Link](./sql/leetcode/1068-product-sales-analysis-I/problem-and-solution.md) |
+| | Python | Leetcode | [Link](./python/leetcode/0169_majority_element/problem-and-solution.md) |
+| | Java | Leetcode | [Link](./java/leetcode/1768MergeStringsAlternately/problem-and-solution.md) |
 
 The review is being done by claude code on a weekly basis and the document is updated.
 
