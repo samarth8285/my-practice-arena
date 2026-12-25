@@ -45,6 +45,9 @@ Including the links for all the problems solved so far
 | 18 | SQL | Leetcode | [Link](./sql/leetcode/1581-customer-who-visited-but-did-not-make-any-transactions/problem-and-solution.md) |
 | | Python | Leetcode | [Link](./python/leetcode/0349_intersection_of_two_arrays/problem-and-solution.md) |
 | | Java | Leetcode | [Link](./java/leetcode/0392IsSubsequence/problem-and-solution.md) |
+| 19 | SQL | Leetcode | [Link](./sql/leetcode/0181-employees-earning-more-than-their-managers/problem-and-solution.md) |
+| | Python | Leetcode | [Link](./python/leetcode/0283_move_zeroes/problem-and-solution.md) |
+| | Java | Leetcode | [Link](./java/leetcode/0067AddBinary/problem-and-solution.md) |
 
 The review is being done by claude code on a weekly basis and the document is updated.
 
