@@ -28,7 +28,7 @@ def merge(nums1: list[int], m: int, nums2: list[int], n: int) -> None:
 
 **Pattern:** Two Pointers And Merging
 
-**Time Complexity:** O(m+n)
+**Time Complexity:** O(n+m)
 
 **Space Complexity:** O(1)
 
