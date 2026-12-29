@@ -2,7 +2,7 @@
 // Time: O(n), Space: O(n)
 
 class Solution {
-    boolean isVowel(char c){
+    private static boolean isVowel(char c){
         return switch (c) {
             case 'a', 'e', 'i', 'o', 'u', 'A', 'E','I', 'O','U' -> true;
             default -> false;

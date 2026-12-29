@@ -12,16 +12,10 @@ The final sorted array should not be returned by the function, but instead be st
 
 ~~~py
 def merge(nums1: list[int], m: int, nums2: list[int], n: int) -> None:
-    """
-    Do not return anything, modify nums1 in-place instead.
-    """
-    if n == 0:
-        return
-
     i, j, k = m-1, m+n-1, n-1
 
-    while (i >= 0 and k >= 0):
-        if (nums1[i] >= nums2[k]):
+    while k >= 0:
+        if i >= 0 and nums1[i] >= nums2[k]:
             nums1[j] = nums1[i]
             i -= 1
         else:
@@ -29,20 +23,10 @@ def merge(nums1: list[int], m: int, nums2: list[int], n: int) -> None:
             k -= 1
         j -= 1
     
-    while (i >= 0):
-        nums1[j] = nums1[i]
-        i -= 1
-        j -= 1
-    
-    while (k >= 0):
-        nums1[j] = nums2[k]
-        k -= 1
-        j -= 1
-    
     return
 ~~~
 
-**Pattern:** Merging and Two Pointers
+**Pattern:** Two Pointers And Merging
 
 **Time Complexity:** O(m+n)
 
@@ -56,4 +40,4 @@ Since the arrays are already sorted I traversed them in reverse and kept a point
 |Parameter | Value | Beats |
 | :- | :- | :- |
 | Runtime | 0 ms | 100.00% |
-| Memory Used | 19.30 MB | 39.77% |
+| Memory Used | 19.30 MB | 39.83% |
