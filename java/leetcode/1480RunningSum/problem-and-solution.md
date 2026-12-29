@@ -25,9 +25,9 @@ class Solution {
 
 **Pattern:** Array Traversal / Prefix Sum
 
-**Time:** O(n)
+**Time Complexity:** O(n)
 
-**Space:** O(n) for the output list
+**Space Complexity:** O(n) for the output list
 
 ## Explanation
 In this problem we had to return the array of numbers which were sum of all the previous elements and current element.

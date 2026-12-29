@@ -1,5 +1,5 @@
 -- Pattern: Self Join
--- Time Complexity: O(n)
+-- Time: O(n)
 
 SELECT e.name AS Employee
 FROM Employee e

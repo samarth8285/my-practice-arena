@@ -1,5 +1,6 @@
 # Pattern: Hash Set and Sorting
 # Time: O(nlogn + mlogm), Space: O(min(n, m))
+
 def intersection(nums1: list[int], nums2: list[int]) -> list[int]:
     nums1.sort()
     nums2.sort()

@@ -1,5 +1,5 @@
 // Pattern: Two Pointers
-// Time Complexity: O(max(n, m)), where n is the length of a and m is the length of b, Space Complexity: O(max(n, m)), the space used to store the result
+// Time: O(max(n, m)), where n is the length of a and m is the length of b, Space: O(max(n, m)), the space used to store the result
 
 class Solution {
     public String addBinary(String a, String b) {

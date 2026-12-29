@@ -1,4 +1,3 @@
-
 # Pattern: Hash Table
 # Time: O(n), Space: O(n) where n is the number of unique characters in the string s
 

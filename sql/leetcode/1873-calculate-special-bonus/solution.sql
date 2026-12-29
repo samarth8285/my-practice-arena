@@ -1,5 +1,6 @@
 -- Pattern: Conditional selection using CASE statement
 -- Time: O(n log n) due to ORDER BY
+
 SELECT employee_id,
     (
         CASE 

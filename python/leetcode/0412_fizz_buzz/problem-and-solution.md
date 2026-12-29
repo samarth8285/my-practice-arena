@@ -24,9 +24,9 @@ def fizzBuzz(n: int) -> list[str]:
 
 **Pattern:** Simulation / Modulo Checks
 
-**Time:** O(n)
+**Time Complexity:** O(n)
 
-**Space:** O(n) for the output list
+**Space Complexity:** O(n) for the output list
 
 ## Explanation
 The problem wanted to display the following under various conditions:

@@ -34,6 +34,7 @@ def isPalindrome(x: int) -> bool:
 **Time Complexity:** O(n), where n is number of digits
 
 **Space Complexity:** O(n)
+
 ## Explanation
 
 In this problem I had to find whether the number is palindrome or not, which means when read from front and back it should mean the same.

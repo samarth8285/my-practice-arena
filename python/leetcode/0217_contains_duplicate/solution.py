@@ -1,5 +1,6 @@
 # Pattern: Hash Set
 # Time: O(n), where n is the length of the input list, Space: O(n), where n is the length of the input list
+
 def containsDuplicate(nums: list[int]) -> bool:
     unique_nums = set()
 

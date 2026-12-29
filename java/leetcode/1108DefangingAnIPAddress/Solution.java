@@ -1,5 +1,6 @@
 // Pattern: String Manipulation
 // Time: O(n), where n is the length of the input string, Space: O(n), where n is the length of the input string
+
 class Solution {
     public String defangIPaddr(String address) {
         String[] newAddressChars = new String[address.length()];

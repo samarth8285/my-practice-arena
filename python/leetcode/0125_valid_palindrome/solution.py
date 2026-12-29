@@ -1,5 +1,6 @@
 # Pattern: Two pointers, String manipulation
 # Time: O(n) where n is the length of the string, Space: O(1)
+
 def isPalindrome(s: str) -> bool:
     i, j = 0, len(s)-1
 
