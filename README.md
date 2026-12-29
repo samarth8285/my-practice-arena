@@ -51,6 +51,9 @@ Including the links for all the problems solved so far
 | 22 | SQL | [Leetcode - 197](./sql/leetcode/0197-rising-temperature/problem-and-solution.md) |
 | | Python | [Leetcode - 88](./python/leetcode/0088_merge_sorted_array/problem-and-solution.md) |
 | | Java | [Leetcode - 345](./java/leetcode/0345ReverseVowelsOfAString/problem-and-solution.md) |
+| 23 | SQL | [Leetcode - 1661](./sql/leetcode/1661-average-time-of-process-per-machine/problem-and-solution.md) |
+| | Python | [Leetcode - 49](./python/leetcode/0049_group_anagrams/problem-and-solution.md) |
+| | Java | [Leetcode - 151](./java/leetcode/0151ReverseWordsInAString/problem-and-solution.md) |
 
 The review is being done by claude code on a weekly basis and the document is updated.
 
