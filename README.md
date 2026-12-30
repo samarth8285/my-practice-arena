@@ -54,6 +54,9 @@ Including the links for all the problems solved so far
 | 23 | SQL | [Leetcode - 1661](./sql/leetcode/1661-average-time-of-process-per-machine/problem-and-solution.md) |
 | | Python | [Leetcode - 49](./python/leetcode/0049_group_anagrams/problem-and-solution.md) |
 | | Java | [Leetcode - 151](./java/leetcode/0151ReverseWordsInAString/problem-and-solution.md) |
+| 24 | SQL | [Leetcode - 577](./sql/leetcode/0577-employee-bonus/problem-and-solution.md) |
+| | Python | [Leetcode - 347](./python/leetcode/0347-top-k-frequent-elements/problem-and-solution.md) |
+| | Java | [Leetcode - 443](./java/leetcode/0443StringCompression/problem-and-solution.md) |
 
 The review is being done by claude code on a weekly basis and the document is updated.
 
