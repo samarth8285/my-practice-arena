@@ -1,4 +1,4 @@
--- Pattern: Self Left Join and Null filtering
+-- Pattern: Left Join and Null filtering
 -- Time: O(n)
 
 SELECT e.name, b.bonus

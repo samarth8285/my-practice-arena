@@ -31,7 +31,7 @@ def productExceptSelf(nums: list[int]) -> list[int]:
 
 **Time Complexity:** O(n)
 
-**Space Complexity:** O(1)
+**Space Complexity:** O(1), extra (output list not counted)
 
 ## Explanation
 I calculated the prefix product and stored in the result array, then I traversed the nums array in reverse and started multiplying the suffix to result.

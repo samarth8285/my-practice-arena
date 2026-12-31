@@ -16,7 +16,7 @@ ON e.empId = b.empId
 WHERE b.bonus < 1000 OR b.bonus IS NULL;
 ~~~
 
-**Pattern:** Self Left Join and Null filtering
+**Pattern:** Left Join and Null filtering
 
 **Time Complexity:** O(n)
 

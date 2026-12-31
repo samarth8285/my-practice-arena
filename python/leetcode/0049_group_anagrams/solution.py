@@ -12,7 +12,7 @@ def groupAnagrams(strs: list[str]) -> list[list[str]]:
         character_counts = [0] * 26
         
         for c in s:
-            character_counts[ord(c)-97] += 1
+            character_counts[ord(c)-ord('a')] += 1
         
         code = tuple(character_counts)
         

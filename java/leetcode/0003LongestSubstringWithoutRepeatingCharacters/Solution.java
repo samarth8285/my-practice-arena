@@ -4,10 +4,6 @@
 class Solution {
     public int lengthOfLongestSubstring(String s) {
         int len = s.length();
-        if (len <= 1){
-            return len;
-        }
-
         Set<Character> charSet = new HashSet<>();
         int start = 0, end = 0;
         int result = 0;

@@ -1,5 +1,5 @@
 # Pattern: Prefix and Suffix Product
-# Time: O(n), Space: O(1)
+# Time: O(n), Space: O(1), extra (output list not counted)
 
 def productExceptSelf(nums: list[int]) -> list[int]:
     nums_length = len(nums)
