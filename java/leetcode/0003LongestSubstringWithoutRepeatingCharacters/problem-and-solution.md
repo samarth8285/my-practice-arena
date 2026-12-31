@@ -8,6 +8,8 @@ Given a string s, find the length of the longest substring without duplicate cha
 ## Solution
 
 ~~~java
+import java.util.*;
+
 class Solution {
     public int lengthOfLongestSubstring(String s) {
         int len = s.length();
