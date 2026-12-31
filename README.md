@@ -57,6 +57,9 @@ Including the links for all the problems solved so far
 | 24 | SQL | [Leetcode - 577](./sql/leetcode/0577-employee-bonus/problem-and-solution.md) |
 | | Python | [Leetcode - 347](./python/leetcode/0347-top-k-frequent-elements/problem-and-solution.md) |
 | | Java | [Leetcode - 443](./java/leetcode/0443StringCompression/problem-and-solution.md) |
+| 25 | SQL | [Leetcode - 1280](./sql/leetcode/1280students-and-examinations/problem-and-solution.md) |
+| | Python | [Leetcode - 238](./python/leetcode/0238_product_of_array_except_self/problem-and-solution.md) |
+| | Java | [Leetcode - 3](./java/leetcode/0003LongestSubstringWithoutRepeatingCharacters/problem-and-solution.md) |
 
 The review is being done by claude code on a weekly basis and the document is updated.
 
