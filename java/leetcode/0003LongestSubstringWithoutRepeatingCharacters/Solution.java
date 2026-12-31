@@ -1,5 +1,5 @@
 // Pattern: Hash Set and Sliding Window
-// Time: O(n), n is the length of the stringSpace: O(min(m, n)) where m is the size of the character set and n is the length of the string
+// Time: O(n), n is the length of the string, Space: O(min(m, n)) where m is the size of the character set and n is the length of the string
 
 import java.util.*;
 
