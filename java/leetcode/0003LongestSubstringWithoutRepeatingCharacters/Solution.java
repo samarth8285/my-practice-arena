@@ -14,14 +14,14 @@ class Solution {
 
         while(end < len){
             char c = s.charAt(end);
-            if (charSet.contains(c)){
-                char cAtStart = s.charAt(start);
-                while(charSet.contains(c)){
-                    charSet.remove(cAtStart);
-                    start += 1;
-                    cAtStart = s.charAt(start);
-                }
+            char cAtStart = s.charAt(start);
+            
+            while(charSet.contains(c)){
+                charSet.remove(cAtStart);
+                start += 1;
+                cAtStart = s.charAt(start);
             }
+            
 
             charSet.add(c);
             result = Math.max(result, charSet.size());

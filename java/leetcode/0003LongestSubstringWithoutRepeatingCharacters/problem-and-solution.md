@@ -21,13 +21,12 @@ class Solution {
 
         while(end < len){
             char c = s.charAt(end);
-            if (charSet.contains(c)){
-                char cAtStart = s.charAt(start);
-                while(charSet.contains(c)){
-                    charSet.remove(cAtStart);
-                    start += 1;
-                    cAtStart = s.charAt(start);
-                }
+            char cAtStart = s.charAt(start);
+            
+            while(charSet.contains(c)){
+                charSet.remove(cAtStart);
+                start += 1;
+                cAtStart = s.charAt(start);
             }
 
             charSet.add(c);
@@ -53,5 +52,5 @@ I travrsed through the array and checked if I have seen the element if not then 
 
 |Parameter | Value | Beats |
 | :- | :- | :- |
-| Runtime | 71 ms | 24.64% |
-| Memory Used | 47.00 MB | 91.39% |
+| Runtime | 65 ms | 52.19% |
+| Memory Used | 47.16 MB | 84.93% |

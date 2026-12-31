@@ -13,18 +13,16 @@ You must write an algorithm that runs in O(n) time and without using the divisio
 ~~~py
 def productExceptSelf(nums: list[int]) -> list[int]:
     nums_length = len(nums)
-    prefix_product, sufix_product = [1] * nums_length, [1] * nums_length
+    result = [1] * nums_length
     
     for i in range(1, nums_length):
-        prefix_product[i] = nums[i-1] * prefix_product[i-1]
+        result[i] = nums[i-1] * result[i-1]
 
-    for i in range(nums_length-2, -1, -1):
-        sufix_product[i] = nums[i+1] * sufix_product[i+1]
+    suffix = 1
 
-    result = [0] * nums_length
-
-    for i in range(0, nums_length):
-        result[i] = (prefix_product[i] * sufix_product[i])
+    for i in range(nums_length-1, -1, -1):
+        result[i] *= suffix
+        suffix *= nums[i]
     
     return result
 ~~~
@@ -33,15 +31,14 @@ def productExceptSelf(nums: list[int]) -> list[int]:
 
 **Time Complexity:** O(n)
 
-**Space Complexity:** O(n)
+**Space Complexity:** O(1)
 
 ## Explanation
-
-I calculated the product of all the number before and after the current one and stored them in prefix and sufix arrays. To the final result I multipled the prefix and suffix arrays.
+I calculated the prefix product and stored in the result array, then I traversed the nums array in reverse and started multiplying the suffix to result.
 
 ## Result
 
 |Parameter | Value | Beats |
 | :- | :- | :- |
-| Runtime | 36 ms | 27.58% |
-| Memory Used | 27.84 MB | 5.04% |
+| Runtime | 26 ms | 43.51% |
+| Memory Used | 25.31 MB | 62.83% |
